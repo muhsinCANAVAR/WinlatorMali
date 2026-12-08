@@ -1,4 +1,4 @@
-name: Build Winlator Mali APK
+name: muhsinCANAVAR by sekiro Mali APK
 
 on:
   workflow_dispatch:
